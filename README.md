@@ -11,6 +11,23 @@ I'm the founding GenAI robotics engineer at a startup in stealth mode. Before th
 
 That's my portfolio up there. Hold the record and it scratches: **[abirxgpt.vercel.app](https://abirxgpt.vercel.app)**
 
+## Play these two in your browser
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://loudmouth32.vercel.app"><img src="assets/loudmouth.png" width="100%" alt="Loudmouth sleeve: an open mouth whose 32 teeth carry gold, diamonds and emeralds"></a>
+      <br><b><a href="https://loudmouth32.vercel.app">Loudmouth</a></b> · <a href="https://github.com/abirxgpt/loudmouth">code</a><br>
+      Beatbox into your mic and get a finished beat back. Two small networks I trained, a sampler and a mastering desk, all in the page.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hand-cut.vercel.app"><img src="assets/handcut.png" width="100%" alt="Handcut sleeve: an orange hand drawn by the single groove of a record"></a>
+      <br><b><a href="https://hand-cut.vercel.app">Handcut</a></b> · <a href="https://github.com/abirxgpt/handcut">code</a><br>
+      A record you scratch with your hands, in the air. Your webcam picture is engraved into its groove as one line.
+    </td>
+  </tr>
+</table>
+
 ## The crate
 
 <table>

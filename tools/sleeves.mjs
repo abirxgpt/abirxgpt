@@ -12,6 +12,8 @@ const [site, out = 'assets'] = process.argv.slice(2);
 if (!site) throw new Error('usage: node tools/sleeves.mjs <portfolio repo> [output folder]');
 const EDGE = process.env.EDGE ?? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const SLEEVES = {
+  loudmouth: 'Loudmouth',
+  handcut: 'Handcut',
   'pair-compression': 'PAIR',
   'sql-copilot': 'SQL Copilot',
   'fraud-gnn': 'Fraud GNN',
